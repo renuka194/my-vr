@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <!-- Spinning cube -->
+      <a-box position="-1 1.5 -3" color="#4CC3D9"
+             animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
+      </a-box>
+
+      <a-sphere position="1 1.5 -3" radius="0.6" color="#EF2D5E"></a-sphere>
+      <a-plane rotation="-90 0 0" width="10" height="10" color="#7BC8A4"></a-plane>
+      <a-sky color="#ECECEC"></a-sky>
+
+      <a-text value="Hello VR!" position="0 2.7 -3" align="center" color="#000"></a-text>
+    </a-scene>
+  </body>
+</html>
